@@ -123,4 +123,4 @@ Prior to the workshop, the participants are advised to perform a few [installati
     Diva in 4 dimensions: [DivaWorkshop2015_diva4D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva4D.pdf)
     New developments: [DivaWorkshop2015_highlights.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_highlights.pdf)
 
-The User Guide can be downloaded from [here]().
+The User Guide can be downloaded from [here](https://github.com/gher-ulg/Diva-User-Guide/blob/master/DivaUserGuide.pdf).
