@@ -6,6 +6,6 @@ Since 2006, we organize a workshop for the users, principally members of the reg
 
 * **Last workshop**: 3-8th October 2016 : [Diva_workshop_2016_Roumaillac](https://github.com/gher-ulg/DIVA/wiki/Diva-workshop-2016-Roumaillac)
 
-* 11th workshop: 9-14th October 2015 : Diva_workshop_2015_Stareso 
+* 11th workshop: 9-14th October 2015 : [Diva_workshop_2015_Stareso](https://github.com/gher-ulg/DIVA/wiki/Diva-workshop-2015-Stareso) 
 
 * Previous_workshops: information about the previous workshops. 
