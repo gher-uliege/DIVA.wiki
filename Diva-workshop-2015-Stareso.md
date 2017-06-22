@@ -45,7 +45,8 @@ Power sockets are [Type~F](http://en.wikipedia.org/wiki/AC_power_plugs_and_socke
 # Registration
 
 Just send an email to Sylvain Watelet (swatelet@ulg.ac.be) with your intention to attend the workshop.
-[edit] Important
+
+## Important
 
 Since the number of participants who can attend the workshop is limited, you are advised to wait for a confirmation before booking your flight tickets.
 Later on we will ask you details concerning your flight schedules, in order to organize transportation from the airport to the workshop venue.
@@ -56,4 +57,40 @@ Preference will be given to researchers so as to ensure a presence of Emodnet an
 Participants have to organize their travel and cover their travel expenses.
 Local accommodation (lodging and food) must be paid on place (approximatively 425€ per person for the five nights; cost of drinks are to be added based on consumption).
 
+# 2013 Program
 
+The 2013 program is given as an example. The final program will be confirmed before the workshop and depends on the level and needs of each participants.
+
+## Monday
+
+* Arrival of participants, checking of hardware, compilers and libraries to be installed (see list of things to be installed).
+* Installation and compilation of the latest stable version of the code. Basic test of the installation for 2D, choice of solver depending on hardware (parallel, serial, iterative)
+* Registration to the Diva user group. 
+
+## Tuesday
+
+* General presentation of the workshop: historic, participants, organization.
+* Presentation of Diva software (formulation, advantages, implementation).
+* Tests with a common data set in 2D (influence of analysis parameters and error field calculation).
+* Extraction of topography and creation of contours from topography.
+* Test with user's data set (2D). 
+
+## Wednesday
+
+* Presentation of GODIVA (Diva with loops on time and depth levels).
+* Test case with a common data set: role of the parameters in the driver file.
+* Extraction of data from ODV spreadsheets.
+* Application with user data. 
+
+## Thursday
+
+* Presentation: recent developments and future improvements of Diva.
+* Application with user data (continued).
+* Advanced analysis (for expert users): advection, source/decay, multivariate analysis, data transformation, correlated observational errors
+* Presentation of the results by the participants. 
+
+## Friday
+
+* User specific questions.
+* Feedback questionnaire.
+* Departure of participants. 
