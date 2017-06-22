@@ -110,3 +110,17 @@ Prior to the workshop, the participants are advised to perform a few [installati
 
 1. One or several data files in [ODV](http://odv.awi.de/) format (spreadsheet). The file may contain several variables if desired.
 2. A topography for you area of interest (you can extract one via [Diva on Web](http://ec.oceanbrowser.net/emodnet/diva.html); just upload a data set and specify as output grid the grid you want for topography later) 
+
+# Group picture
+
+![image](https://user-images.githubusercontent.com/19711048/27435457-989e12e2-575c-11e7-86a1-3c8429bb2f9f.png)
+
+# Presentations
+
+    General information for participants: [DivaWorkshop2015_general.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_general.pdf)
+    Installation: [DivaWorkshop2015_installation.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_installation.pdf)
+    Diva in 2 dimensions: [DivaWorkshop2015_diva2D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva2D.pdf)
+    Diva in 4 dimensions: [DivaWorkshop2015_diva4D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva4D.pdf)
+    New developments: [DivaWorkshop2015_highlights.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_highlights.pdf)
+
+The User Guide can be downloaded from [here]().
