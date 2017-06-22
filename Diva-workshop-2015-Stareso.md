@@ -94,3 +94,19 @@ The 2013 program is given as an example. The final program will be confirmed bef
 * User specific questions.
 * Feedback questionnaire.
 * Departure of participants. 
+
+# Requirements
+
+Prior to the workshop, the participants are advised to perform a few [installations](http://modb.oce.ulg.ac.be/mediawiki/index.php/Diva_installation) of software and to prepare their own data files.
+
+## Software
+
+1. Compilation and execution: [cygwin](http://www.cygwin.com/) (if windows machine), a Fortran compiler (gfortran, ifort, …) and the netcdf library compiled with the same Fortran compiler that will be used for Diva.
+2. Visualization of results: gnuplot, [ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html), [ncbrowse](http://www.epic.noaa.gov/java/ncBrowse/) or any other plotting software that can read NetCDF format.
+3. Processing of results and advanced plotting: [python](http://www.python.org/), [octave](http://www.gnu.org/software/octave/) or [matlab](http://www.mathworks.es/products/matlab/), and the NetCDF toolbox.
+4. Check the page dedicated to the [plotting tools](http://modb.oce.ulg.ac.be/mediawiki/index.php/DIVA#Plotting_tools). 
+
+## Data files
+
+1. One or several data files in [ODV](http://odv.awi.de/) format (spreadsheet). The file may contain several variables if desired.
+2. A topography for you area of interest (you can extract one via [Diva on Web](http://ec.oceanbrowser.net/emodnet/diva.html); just upload a data set and specify as output grid the grid you want for topography later) 
