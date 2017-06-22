@@ -117,10 +117,10 @@ Prior to the workshop, the participants are advised to perform a few [installati
 
 # Presentations
 
-    General information for participants: [DivaWorkshop2015_general.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_general.pdf)
-    Installation: [DivaWorkshop2015_installation.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_installation.pdf)
-    Diva in 2 dimensions: [DivaWorkshop2015_diva2D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva2D.pdf)
-    Diva in 4 dimensions: [DivaWorkshop2015_diva4D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva4D.pdf)
-    New developments: [DivaWorkshop2015_highlights.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_highlights.pdf)
+*  General information for participants: [DivaWorkshop2015_general.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_general.pdf)
+*  Installation: [DivaWorkshop2015_installation.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_installation.pdf)
+*  Diva in 2 dimensions: [DivaWorkshop2015_diva2D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva2D.pdf)
+*  Diva in 4 dimensions: [DivaWorkshop2015_diva4D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_diva4D.pdf)
+*  New developments: [DivaWorkshop2015_highlights.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2015_highlights.pdf)
 
-The User Guide can be downloaded from [here](https://github.com/gher-ulg/Diva-User-Guide/blob/master/DivaUserGuide.pdf).
+The User Guide can be downloaded from [here](https://github.com/gher-ulg/Diva-User-Guide/raw/master/DivaUserGuide.pdf).
