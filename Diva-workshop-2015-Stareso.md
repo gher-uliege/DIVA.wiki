@@ -8,16 +8,16 @@ The accommodation at STARESO before Friday and after Wednesday is not possible..
 
 # Venue
 
-The workshop will be held at Stareso research station, with rooms in the Revellata lighthouse and meetings in the station.
+The workshop will be held at [Stareso](http://www.stareso.ulg.ac.be/Stareso/Stareso.html/) research station, with rooms in the Revellata lighthouse and meetings in the station.
 
 ![image](https://user-images.githubusercontent.com/19711048/27429368-247363a2-5745-11e7-886a-244913a111eb.png)
 
 ## How to get there?
 
-*  Plane: you need to flight into Calvi's airport (usually via Paris, Marseilles or Nice), unless you want to spent some hours driving around the island:
+*  Plane: you need to flight into [Calvi's airport](http://www.calvi.aeroport.fr/AeroportCal/accueilAeroCal.php) (usually via Paris, Marseilles or Nice), unless you want to spent some hours driving around the island:
     * from Ajaccio (165 km, > 2h30) 
     * or from Bastia (109 km, > 1h45) 
-Consider the travel times above and note that rental cars cannot be used in the last 3 km of the road to the Research Station. So try to arrive at Calvi's airport. 
+Consider the travel times above and note that rental cars cannot be used in the last 3 km of the road to the Research Station. So try to arrive at [Calvi's airport](http://www.calvi.aeroport.fr/AeroportCal/accueilAeroCal.php). 
 
 *  Local train : There is a comfortable train connecting Ajaccio and Bastia to Calvi, if you like wonderful sceneries. We highly recommend the moutainous trip between Ajaccio and Calvi. Maps, timetables and prices : cfc 
 
