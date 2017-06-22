@@ -26,44 +26,45 @@ Just send an email to Sylvain (swatelet@ulg.ac.be) with your intention to attend
 
 As in the previous editions of the workshop, the program will be adapted to each participant, according to its needs and to its experience with the software.
 
-##Monday
+## Monday
 
 *  Arrival of participants, checking of hardware, compilers and libraries to be installed (see list of things to be installed).
-*     Installation and compilation of the latest stable version of the code. Basic test of the installation for 2D, choice of solver depending on hardware (parallel, serial, iterative)
-*     Registration to the Diva user group. 
+*  Installation and compilation of the latest stable version of the code. Basic test of the installation for 2D, choice of solver depending on hardware (parallel, serial, iterative)
+*  Registration to the Diva user group. 
 
 An evening buffet is planned to allow for late arrivals.
 
-##Tuesday
+## Tuesday
 
-    General presentation of the workshop: historic, participants, organization.
-    Presentation of Diva software (formulation, advantages, implementation).
-    Tests with a common data set in 2D (influence of analysis parameters and error field calculation).
-    Extraction of topography and creation of contours from topography.
-    Test with user's data set (2D). 
+*  General presentation of the workshop: historic, participants, organization.
+*  Presentation of Diva software (formulation, advantages, implementation).
+*  Tests with a common data set in 2D (influence of analysis parameters and error field calculation).
+*  Extraction of topography and creation of contours from topography.
+*  Test with user's data set (2D). 
 
 Evening dinner in village restaurant.
-Wednesday
 
-    Presentation of GODIVA (Diva with loops on time and depth levels).
-    Test case with a common data set: role of the parameters in the driver file.
-    Extraction of data from ODV spreadsheets.
-    Application with user data. 
+## Wednesday
 
-Thursday
+*  Presentation of GODIVA (Diva with loops on time and depth levels).
+*  Test case with a common data set: role of the parameters in the driver file.
+*  Extraction of data from ODV spreadsheets.
+*  Application with user data. 
 
-    Presentation: recent developments and future improvements of Diva.
-    Application with user data (continued).
-    Advanced analysis (for expert users): advection, source/decay, multivariate analysis, data transformation, correlated observational errors
-    Presentation of the results by the participants. 
+## Thursday
 
-Friday
+*  Presentation: recent developments and future improvements of Diva.
+*  Application with user data (continued).
+*  Advanced analysis (for expert users): advection, source/decay, multivariate analysis, data transformation, correlated observational errors
+*  Presentation of the results by the participants. 
 
-    User specific questions.
-    Feedback questionnaire.
-    Departure of participants. 
+## Friday
 
- Requirements
+*  User specific questions.
+*  Feedback questionnaire.
+*  Departure of participants. 
+
+# Requirements
 
 Prior to the workshop, the participants are advised to perform a few installations of software and to prepare their own data files.
 Software
@@ -88,7 +89,4 @@ The presentations and tutorials made during the workshop are available here:
     Diva in 4 dimensions: DivaWorkshop2016_diva4D.pdf
     New developments: DivaWorkshop2016_new_developments.pdf
     Advanced features: DivaWorkshop2016_advanced_features.pdf 
-
-![google](https://lh3.googleusercontent.com/9E6xjKzICXWWjDjyLbh8k6lxM-wEGni_3g5ypWicHXu2-HfUepX8tb6CbM4dAFSlH7qxecr9VNYQsTo4Gd968HFUJtxHJqthJBuiRVtSSfiUCUDpz4r0-EtH-XdI2-wnl8ghl7s4gb8B7iWVkXBkWOHzoBkMljakIZ4_Q9lC_zs9BFaPcA5VX_8QL8sCMmTUH2pJnBs2OpQST_lhsRpZOa-nxRoKYkGUTU_GJOkUJnYf-T4bLI6LXcK6If47n1TSth1NjCXr_MR1UOolYR4fSbdfw_jpJINgtkPpPslcGi7rWNYByUQxN2s9u-d6xDiXGAM_g37fkqtE3zSOlFkaOw36nZDtex3F5WjCI266MOHVAiWi4nSRf7oOTu9X7FYO1TChwZzq6uWZVsoicfnmb4bdUbn0EqYkao_8MHh6-RVenwuy96ht2Ec3fzJ0EAKyR23kSoM7sHOFTmNTWLKxgixUW08ohOV_LZ1tbnC7ysITOPwgqghGSYOow2Ws8l-LJGDgbKYtUaHPaV-Sh52DT5o8aGy5E0AcKYukYcVPkrEJ_XddXzaEBW-Joh_AfnMXqhMqfZIIOEeBeSzcNwK_44M_74Tug03KJM61Y3rc_dinxJP12sqNXJ35mlDvM9RYM-7BNyIMFdPE50iFSQFwEuf6iZ6KfBzbMCWjrzfNTg=w1430-h953-no)
-
 
