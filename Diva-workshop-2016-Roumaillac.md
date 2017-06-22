@@ -83,10 +83,10 @@ Prior to the workshop, the participants are advised to perform a few installatio
 
 The presentations and tutorials made during the workshop are available here:
 
-*   General information for participants: DivaWorkshop2016_general.pdf
-*   Installation: DivaWorkshop2016_installation.pdf
-*   Diva in 2 dimensions: DivaWorkshop2016_diva2D.pdf
-*   Diva in 4 dimensions: DivaWorkshop2016_diva4D.pdf
-*   New developments: DivaWorkshop2016_new_developments.pdf
-*   Advanced features: DivaWorkshop2016_advanced_features.pdf 
+*   General information for participants: [DivaWorkshop2016_general.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2016_general.pdf)
+*   Installation: [DivaWorkshop2016_installation.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2016_installation.pdf)
+*   Diva in 2 dimensions: [DivaWorkshop2016_diva2D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2016_diva2D.pdf)
+*   Diva in 4 dimensions: [DivaWorkshop2016_diva4D.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2016_diva4D.pdf)
+*   New developments: [DivaWorkshop2016_new_developments.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2016_new_developments.pdf)
+*   Advanced features: [DivaWorkshop2016_advanced_features.pdf](http://modb.oce.ulg.ac.be/mediawiki/upload/DIVA/talks/DivaWorkshop2016_advanced_features.pdf) 
 
