@@ -6,13 +6,13 @@ The dates of the workshop are from Monday 3 to Friday 7 October 2016. The partic
 
 # Venue
 
-The workshop will be held at Roumaillac [lodge](http://www.gite-roumaillac.fr/en?set_language=en). The lodge is located a few kilometers from the town of [Bergerac](http://www.bergerac-tourisme.com/), in the southwest of France. See also [Facebook](https://www.facebook.com/roumaillac) 
+The workshop will be held at Roumaillac [lodge](http://www.gite-roumaillac.fr/en?set_language=en). The lodge is located a few kilometers from the town of [Bergerac](http://www.bergerac-tourisme.com/), in the southwest of France. See also [Facebook](https://www.facebook.com/roumaillac).
 
 ![image](https://user-images.githubusercontent.com/19711048/27424416-3bbfca06-5735-11e7-8aaf-172f04309690.png)
 
 ## How to get there?
 
-Bergerac airport has regular connections with Paris-Orly, Charleroi and several towns in the UK, see schedules. Bordeaux airport is another possible income point. Transports from the airports to the lodge will be arranged depending on the arrival of the participants. Please contact us if you want us to pick you up or if you plan to rent a car and could take some other participants. Also let us know if you arrive earlier or leave later than the workshop dates. For those who want to travel by train, check voyages-SNCF, SNCB-Europe or send an email to swatelet@ulg.ac.be.
+Bergerac [airport](http://www.bergerac.aeroport.fr/) has regular connections with Paris-Orly, Charleroi and several towns in the UK, see [schedules](http://www.bergerac.aeroport.fr/english/schedules-destinations/departures). Bordeaux [airport](http://www.bordeaux.aeroport.fr/en) is another possible income point. Transports from the airports to the lodge will be arranged depending on the arrival of the participants. Please contact us if you want us to pick you up or if you plan to rent a car and could take some other participants. Also let us know if you arrive earlier or leave later than the workshop dates. For those who want to travel by train, check [voyages-SNCF](http://be.voyages-sncf.com/en/), [SNCB-Europe](https://www.b-europe.com/Travel/Booking/Tickets?autoactivatestep2=false&origin=&dest=&traveltype=TwoWay&outbound=&outboundt=&outboundtp=DepartureTime&inbound=&inboundt=&inboundtp=DepartureTime&comfortclass=2&ticketlanguage=en&travelparty=%257B%2522P%2522%253A%255B%257B%2522T%2522%253A%2522A%2522%252C%2522R%2522%253A%255B%2522%2522%255D%257D%255D%252C%2522M%2522%253Afalse%257D#stepTravelWish) or send an email to (swatelet@ulg.ac.be).
 
 ## Accommodation
 
