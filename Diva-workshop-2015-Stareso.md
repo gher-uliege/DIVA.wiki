@@ -19,6 +19,18 @@ The workshop will be held at [Stareso](http://www.stareso.ulg.ac.be/Stareso/Star
     * or from Bastia (109 km, > 1h45) 
 Consider the travel times above and note that rental cars cannot be used in the last 3 km of the road to the Research Station. So try to arrive at [Calvi's airport](http://www.calvi.aeroport.fr/AeroportCal/accueilAeroCal.php). 
 
-*  Local train : There is a comfortable train connecting Ajaccio and Bastia to Calvi, if you like wonderful sceneries. We highly recommend the moutainous trip between Ajaccio and Calvi. Maps, timetables and prices : cfc 
+*  Local train : There is a comfortable train connecting Ajaccio and Bastia to Calvi, if you like wonderful sceneries. We highly recommend the moutainous trip between Ajaccio and Calvi. Maps, timetables and prices : [cfc](http://cf-corse.fr/en/) 
 
-*  Ferry & TGV : Ferries to Corsica are operated by Corsica Ferries, SNCM and Moby Lines from France (Marseille, Nice, Toulon) and Italy (Savona, Livorno and Genova) to Ajaccio, Bastia and Calvi. Some connections are seasonal. Marseille and Nice are connected to the high speed train line with fast and direct connections from Paris and Brussels (hub to London, Amsterdam, Frankfurt). Timetables and prices : B-Europe. More info to avoid flying : UK-to-Corsica. 
+*  Ferry & TGV : Ferries to Corsica are operated by Corsica Ferries, SNCM and Moby Lines from France (Marseille, Nice, Toulon) and Italy (Savona, Livorno and Genova) to Ajaccio, Bastia and Calvi. Some connections are seasonal. Marseille and Nice are connected to the high speed train line with fast and direct connections from Paris and Brussels (hub to London, Amsterdam, Frankfurt). Timetables and prices : [B-Europe](https://www.b-europe.com/Travel). More info to avoid flying : [UK-to-Corsica](http://www.seat61.com/France.htm#London%20to%20Corsica%20by%20train%20and%20ferry). 
+
+# Logistics
+
+* Transports from the Calvi airport to STARESO will be arranged according to the arrival of the participants.
+
+Please provide us with your flight schedules (arrival/departure times at at/from Calvi as well as flight number).
+
+* We cannot arrange car trips from Bastia to Calvi.
+
+If you plan to rent a car, let us know so that we can arrange trips for other participants arriving at the same time.
+
+* Let us know if you arrive earlier or leave later than the workshop dates. 
