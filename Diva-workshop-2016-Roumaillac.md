@@ -6,6 +6,8 @@ The dates of the workshop are from Monday 3 to Friday 7 October 2016. The partic
 
 # Venue
 
+![image](https://user-images.githubusercontent.com/19711048/27424416-3bbfca06-5735-11e7-8aaf-172f04309690.png)
+
 The workshop will be held at Roumaillac lodge. The lodge is located a few kilometers from the town of Bergerac, in the southwest of France. See also Facebook 
 
 ## How to get there?
