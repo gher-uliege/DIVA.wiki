@@ -67,26 +67,27 @@ Evening dinner in village restaurant.
 # Requirements
 
 Prior to the workshop, the participants are advised to perform a few installations of software and to prepare their own data files.
-Software
+
+## Software
 
     Compilation and execution: cygwin (if windows machine), a Fortran compiler (gfortran, ifort, …) and the netcdf library compiled with the same Fortran compiler that will be used for Diva.
     Visualization of results: gnuplot, ncview, ncbrowse or any other plotting software that can read NetCDF format.
     Processing of results and advanced plotting: matlab or octave, and a the NetCDF toolbox. 
 
-Data files
+## Data files
 
     One or several data files in ODV format (spreadsheet). The file may contain several variables if desired.
     A topography for you area of interest. 
 
 
- Presentations
+# Presentations
 
 The presentations and tutorials made during the workshop are available here:
 
-    General information for participants: DivaWorkshop2016_general.pdf
-    Installation: DivaWorkshop2016_installation.pdf
-    Diva in 2 dimensions: DivaWorkshop2016_diva2D.pdf
-    Diva in 4 dimensions: DivaWorkshop2016_diva4D.pdf
-    New developments: DivaWorkshop2016_new_developments.pdf
-    Advanced features: DivaWorkshop2016_advanced_features.pdf 
+*   General information for participants: DivaWorkshop2016_general.pdf
+*   Installation: DivaWorkshop2016_installation.pdf
+*   Diva in 2 dimensions: DivaWorkshop2016_diva2D.pdf
+*   Diva in 4 dimensions: DivaWorkshop2016_diva4D.pdf
+*   New developments: DivaWorkshop2016_new_developments.pdf
+*   Advanced features: DivaWorkshop2016_advanced_features.pdf 
 
