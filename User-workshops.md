@@ -1,0 +1,9 @@
+Since 2006, we organize a workshop for the users, principally members of the region groups responsible for the climatology production in SeaDataNet. During these workshop, several experts are present to help newcomers, but also latest developments are presented for advanced users. Generally a wish-list from users is established at the end of the workshop. Please contact us if you are interested in attending.
+
+    Last workshop: 3-8th October 2016 : Diva_workshop_2016_Roumaillac 
+
+    11th workshop: 9-14th October 2015 : Diva_workshop_2015_Stareso 
+
+    Previous_workshops: information about the previous workshops. 
+
+
