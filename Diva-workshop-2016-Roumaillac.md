@@ -16,11 +16,11 @@ Bergerac [airport](http://www.bergerac.aeroport.fr/) has regular connections wit
 
 ## Accommodation
 
-The participants will be housed in the lodge. Bath towels and soap are provided in the rooms. Meals are taken on place. Power sockets are Type~F, some of you may need adapters.
+The participants will be housed in the lodge. Bath towels and soap are provided in the rooms. Meals are taken on place. Power sockets are [Type~F](http://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F5_.28French.29), some of you may need adapters.
 
 # Registration
 
-Just send an email to Sylvain (swatelet@ulg.ac.be) with your intention to attend the workshop. Later on we will ask you details concerning your flight/train schedules, in order to organize the drives from the airport/train station to the workshop venue.
+Just send an email to [Sylvain](mailto:swatelet@ulg.ac.be) with your intention to attend the workshop. Later on we will ask you details concerning your flight/train schedules, in order to organize the drives from the airport/train station to the workshop venue.
 
 # Program
 
@@ -30,7 +30,7 @@ As in the previous editions of the workshop, the program will be adapted to each
 
 *  Arrival of participants, checking of hardware, compilers and libraries to be installed (see list of things to be installed).
 *  Installation and compilation of the latest stable version of the code. Basic test of the installation for 2D, choice of solver depending on hardware (parallel, serial, iterative)
-*  Registration to the Diva user group. 
+*  Registration to the [Diva user group](https://groups.google.com/forum/#!forum/diva_users). 
 
 An evening buffet is planned to allow for late arrivals.
 
@@ -70,7 +70,7 @@ Prior to the workshop, the participants are advised to perform a few installatio
 
 ## Software
 
-1.  Compilation and execution: cygwin (if windows machine), a Fortran compiler (gfortran, ifort, …) and the netcdf library compiled with the same Fortran compiler that will be used for Diva.
+1.  Compilation and execution: [cygwin](http://www.cygwin.com/) (if windows machine), a Fortran compiler (gfortran, ifort, …) and the netcdf library compiled with the same Fortran compiler that will be used for Diva.
 2.  Visualization of results: gnuplot, ncview, ncbrowse or any other plotting software that can read NetCDF format.
 3.  Processing of results and advanced plotting: matlab or octave, and a the NetCDF toolbox. 
 
