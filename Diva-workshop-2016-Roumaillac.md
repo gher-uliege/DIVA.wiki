@@ -1,4 +1,4 @@
-The Diva workshop is intended for all kinds of users of the software (beginners, intermediate, or experts), especially the partners to to the [Seadatanet2](http://www.seadatanet.org/) and Emodnet projects. 
+The Diva workshop is intended for all kinds of users of the software (beginners, intermediate, or experts), especially the partners to to the [Seadatanet2](http://www.seadatanet.org/) and [Emodnet](http://www.emodnet-chemistry.eu/portal/portal/) projects. 
 
 # Dates
 
@@ -6,9 +6,9 @@ The dates of the workshop are from Monday 3 to Friday 7 October 2016. The partic
 
 # Venue
 
-![image](https://user-images.githubusercontent.com/19711048/27424416-3bbfca06-5735-11e7-8aaf-172f04309690.png)
+The workshop will be held at Roumaillac [lodge](http://www.gite-roumaillac.fr/en?set_language=en). The lodge is located a few kilometers from the town of [Bergerac](http://www.bergerac-tourisme.com/), in the southwest of France. See also [Facebook](https://www.facebook.com/roumaillac) 
 
-The workshop will be held at Roumaillac lodge. The lodge is located a few kilometers from the town of Bergerac, in the southwest of France. See also Facebook 
+![image](https://user-images.githubusercontent.com/19711048/27424416-3bbfca06-5735-11e7-8aaf-172f04309690.png)
 
 ## How to get there?
 
