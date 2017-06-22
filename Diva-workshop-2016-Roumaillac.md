@@ -1,4 +1,4 @@
-The Diva workshop is intended for all kinds of users of the software (beginners, intermediate, or experts), especially the partners to to the Seadatanet2 and Emodnet projects. 
+The Diva workshop is intended for all kinds of users of the software (beginners, intermediate, or experts), especially the partners to to the [Seadatanet2](http://www.seadatanet.org/) and Emodnet projects. 
 
 # Dates
 
