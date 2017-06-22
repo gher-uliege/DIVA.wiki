@@ -42,3 +42,18 @@ Bath towels and soap are provided in the rooms.
 Meals are taken on place. Let us know in advance if you have any food preference.
 Power sockets are [Type~F](http://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F5_.28French.29), some of you may need adapters.
 
+# Registration
+
+Just send an email to Sylvain Watelet (swatelet@ulg.ac.be) with your intention to attend the workshop.
+[edit] Important
+
+Since the number of participants who can attend the workshop is limited, you are advised to wait for a confirmation before booking your flight tickets.
+Later on we will ask you details concerning your flight schedules, in order to organize transportation from the airport to the workshop venue.
+Preference will be given to researchers so as to ensure a presence of Emodnet and SeaDataNet partners.
+
+## Costs
+
+Participants have to organize their travel and cover their travel expenses.
+Local accommodation (lodging and food) must be paid on place (approximatively 425€ per person for the five nights; cost of drinks are to be added based on consumption).
+
+
