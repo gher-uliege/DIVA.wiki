@@ -65,8 +65,7 @@ some of you may need adapters.
 Registration
 ------------
 
-Just send an email to Sylvain Watelet (**swatelet@doct.ulg.ac.be**) with
-your intention to attend the workshop.\
+Just send an email to Sylvain Watelet with your intention to attend the workshop.
 
 ### Important
 
@@ -87,7 +86,6 @@ Local accommodation (lodging and food) must be paid on place
 (approximatively 340€ per person for the four nights; cost of drinks are
 to be added based on consumption).
 
-</div>
 2013 Program
 ------------
 
@@ -95,7 +93,7 @@ The 2013 program is given as an example. The final program will be
 confirmed before the workshop and depends on the level and needs of each
 participants.
 
-*' Monday*'
+#### Monday
 
 -   Arrival of participants, checking of hardware, compilers and
     libraries to be installed (see list of things to be installed).
@@ -133,7 +131,7 @@ participants.
     errors
 -   Presentation of the results by the participants.
 
-*' Friday*'
+#### Friday
 
 -   User specific questions.
 -   Feedback questionnaire.
