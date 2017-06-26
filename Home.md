@@ -8,4 +8,4 @@ Since 2006, we organize a workshop for the users, principally members of the reg
 
 * 11th workshop: 9-14th October 2015 : [Diva_workshop_2015_Stareso](https://github.com/gher-ulg/DIVA/wiki/Diva-workshop-2015-Stareso) 
 
-* Previous_workshops: information about the previous workshops. 
+* [Previous_workshops](./Previous-workshops.md): information about the previous workshops. 
